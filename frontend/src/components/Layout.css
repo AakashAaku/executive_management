@@ -1,0 +1,53 @@
+/* Smooth transitions for sidebar */
+.sidebar-container {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Custom scrollbar for sidebar */
+.sidebar-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar-container::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-container::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 3px;
+}
+
+.sidebar-container::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* Smooth hover effects */
+.MuiListItem-root {
+  transition: all 0.2s ease-in-out !important;
+}
+
+/* Icon animations */
+.MuiListItemIcon-root svg {
+  transition: transform 0.2s ease-in-out;
+}
+
+.MuiListItem-root:hover .MuiListItemIcon-root svg {
+  transform: scale(1.1);
+}
+
+/* Tooltip styling */
+.MuiTooltip-tooltip {
+  background: rgba(0, 0, 0, 0.87) !important;
+  font-size: 0.75rem !important;
+  padding: 8px 12px !important;
+}
+
+/* Avatar hover effect */
+.MuiAvatar-root {
+  transition: transform 0.2s ease-in-out;
+}
+
+.MuiAvatar-root:hover {
+  transform: scale(1.05);
+}
+
